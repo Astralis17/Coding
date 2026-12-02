@@ -163,7 +163,7 @@ class SphereManager(dict):
         def __init__(self):
                 self = {0:0}
 
-        def addSphere(self, position, window=display, size=15, mass=2, velocity=None, elasticity=1):
+        def addSphere(self, position, window=display, size=15, mass=2, velocity=None, elasticity=0.7):
                 s = Sphere(position, window, size, mass, velocity, elasticity, self)
                 self.update({s.id: s})
                 self.occupiedIds = range(s.id+1)
@@ -217,9 +217,12 @@ class Cursor():
 
 sphereManager = SphereManager()
 wallManager = WallManager()
-sphereManager.addSphere([50, 500], mass = 100, velocity=[1, -2])
-sphereManager.addSphere([100, 500], mass = 1, velocity=[0, 3])
-sphereManager.addSphere([750, 100], mass = 2, velocity=[-6, 13])
+# sphereManager.addSphere([50, 500], mass = 100, velocity=[1, -2])
+# sphereManager.addSphere([100, 500], mass = 1, velocity=[0, 3])
+# sphereManager.addSphere([750, 100], mass = 2, velocity=[-6, 13])
+
+sphereManager.addSphere([50,400], mass = 1, velocity = [4,0])
+sphereManager.addSphere([250,415], mass = 1, velocity = [0,0])
 
 wallManager.addWall((0,0,-50,600), drawing=True)  # Left
 wallManager.addWall((0,0,800,-50), drawing=True)  # Top

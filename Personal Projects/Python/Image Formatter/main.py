@@ -37,7 +37,7 @@ def viewFiles(mode):
             print(f"\t{fileNames[file]}")
 
 # dirPath = aTools.localPath("./images")
-dirPath = aTools.localPath("../../../WTAOW/C&C")
+dirPath = "/home/astralis17/Documents/Obsidian/Notes V2/Education/Leaving Cert/Physics Project/Photos"
 scanDir(dirPath)
 filetypes = files.keys()
 
@@ -79,7 +79,7 @@ while not ready:
 print(f"Converting {inputType} files to {outputType} files")
 
 filesToConvert = [DirEntries[file] for file in files[inputType]]
-print(f"{useCache=}")
+# print(f"{useCache=}")
 for i in tqdm.trange(len(filesToConvert)):
     file = filesToConvert[i]
     inCache = False

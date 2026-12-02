@@ -9,3 +9,4 @@ pycache*
 *__pycache__*
 Rust
 sync
+scripts

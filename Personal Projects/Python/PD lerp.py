@@ -10,7 +10,7 @@ def lerp(current, target, velocity, dt, p_gain, d_gain):
                         acceleration[i] = (target[i] - current[i]) * p_gain - velocity[i] * d_gain
                 else:
                         acceleration[i] = 0
-                        velocity [i]*= 0.98
+                        velocity [i]*= 0
 
                 velocity[i] += acceleration[i] * dt
                 current[i] += velocity[i] * dt
@@ -21,8 +21,8 @@ def lerp(current, target, velocity, dt, p_gain, d_gain):
 cubePos = [0, windowDimensions[1]/2]
 cubeVelocity = [0,0]
 acceleration = [0,1]
-p = 15
-d = 1
+p = 150
+d = 15
 
 
 
